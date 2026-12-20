@@ -97,13 +97,13 @@ STS2Mod-幻杀/
 - 感谢 Baselib 制作者提供的文档，感谢 GitHub 项目 [@jiegec/STS2RevertAnthony](https://github.com/jiegec/STS2RevertAnthony)
   提供的源码参考。
 
-## 开源地址
+## 仓库地址
 
 - 仓库：<https://github.com/Rim-World/STS2Mod-Replace-ShadowStep-with-PhantasmalKiller>
 - 欢迎在评论区提出意见与反馈。
 
-## License
+## 许可
 
-代码部分采用 MIT 许可，全文见 [LICENSE](LICENSE)。mod 内的卡名、卡图、卡面文本、Buff 图标等素材
-取自《杀戮尖塔 1》/《杀戮尖塔 2》，版权归其权利人（Mega Crit Games, LLC）所有；本项目为免费的
-非商业同人 mod。
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
+
+mod 内的卡名、卡图、卡面文本、Buff 图标等素材取自《杀戮尖塔 1》/《杀戮尖塔 2》，版权归其权利人（Mega Crit Games, LLC）所有；本项目为免费的非商业同人 mod。
